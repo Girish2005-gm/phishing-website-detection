@@ -1,0 +1,12 @@
+# ML + Data Processing
+pandas
+numpy
+scikit-learn
+xgboost
+joblib
+
+# Web App
+Flask
+
+# Optional (only if you use notebooks)
+jupyter
